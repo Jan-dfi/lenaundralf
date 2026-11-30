@@ -152,6 +152,7 @@
     $('rmeta').textContent = b.meta; $('rtxt').textContent = b.text;
     $('rfacts').innerHTML = b.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
     $('rbtn').innerHTML = b.link ? `<a class="btn" href="${b.link}" target="_blank" rel="noopener">Bei Amazon ansehen →</a>` : '<span class="btn btn-soon">Bald erhältlich</span>';
+    zaehle('buch/' + b.slug, 'Buch angesehen: ' + b.title);
     showCover();
     reader.classList.add('open'); reader.setAttribute('aria-hidden', 'false'); history.replaceState(null, '', '#' + b.slug);
     $('close').focus({ preventScroll: true });
@@ -205,3 +206,15 @@
   const start = BOOKS.find(b => '#' + b.slug === location.hash);
   if (start) setTimeout(() => openBook(start.i), 300);
 })();
+
+// Besucherstatistik (GoatCounter, ohne Cookies): Buchansichten und Klicks auf Amazon-Links zählen
+function zaehle(path, title) {
+  try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch (e) {}
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href*="amazon."]');
+  if (!a) return;
+  const asin = (a.href.match(/\/dp\/([A-Z0-9]{10})/) || [])[1] || 'sonstiger-link';
+  const art = a.closest('article.book'), h = art ? art.querySelector('h4') : document.getElementById('rtitle');
+  zaehle('amazon/' + asin, 'Amazon-Klick: ' + ((h && h.textContent.trim()) || asin));
+});
