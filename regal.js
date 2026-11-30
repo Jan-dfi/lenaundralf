@@ -130,12 +130,19 @@
   }
 
   document.querySelectorAll('.pill[data-f]').forEach(p => p.onclick = () => {
-    document.querySelectorAll('.pill[data-f]').forEach(x => x.classList.remove('on')); p.classList.add('on'); filter = p.dataset.f; render();
+    document.querySelectorAll('.pill[data-f]').forEach(x => x.classList.remove('on')); p.classList.add('on'); filter = p.dataset.f; zaehle('filter/' + filter.toLowerCase().replace(/ /g, '-'), 'Filter: ' + p.textContent.trim()); render();
   });
   document.getElementById('fabZoom').onclick = () => { big = !big; setSize(); render(); };
   const q = document.getElementById('q');
   document.getElementById('fabSearch').onclick = () => { q.classList.toggle('open'); if (q.classList.contains('open')) q.focus(); else { q.value = ''; query = ''; render(); } };
-  q.oninput = () => { query = q.value.trim().toLowerCase(); render(); };
+  let st, letzteSuche = '';
+  q.oninput = () => {
+    query = q.value.trim().toLowerCase(); render();
+    clearTimeout(st); st = setTimeout(() => {
+      if (query.length < 3 || query === letzteSuche) return; letzteSuche = query;
+      zaehle('suche/' + query.replace(/[^a-z0-9äöüß]+/g, '-').slice(0, 40), `Suche: „${query.slice(0, 40)}“ (${list.length} Treffer)`);
+    }, 1500);
+  };
   function setSize() {
     const m = innerWidth < 760;
     document.documentElement.style.setProperty('--ch', (m ? (big ? 210 : Math.max(120, Math.min(160, (innerWidth - 80) / 3 / 0.72))) : (big ? 270 : 205)) + 'px');
@@ -174,13 +181,15 @@
     $('pimg').src = `vorschau/${b.ordner}/${k + 1}.jpg`; $('pimg').alt = `${b.title} – Leseprobe Seite ${k + 1}`;
     $('pdots').innerHTML = Array.from({ length: b.vorschau }, (_, j) => `<i class="${j === k ? 'on' : ''}"></i>`).join('');
     $('pprev').disabled = k === 0; $('pnext').disabled = k === b.vorschau - 1;
+    if (k === b.vorschau - 1 && endeGezaehlt !== current) { endeGezaehlt = current; zaehle('leseprobe-ende/' + b.slug, 'Leseprobe bis zum Ende: ' + b.title); }
   }
   function turn(d) {
     const b = BOOKS[current], k = page + d; if (page < 0 || k < 0 || k >= b.vorschau) return;
     const im = $('pimg'); im.classList.add('out');
     setTimeout(() => { showPage(k); im.classList.remove('out'); im.classList.add('in'); void im.offsetWidth; im.classList.remove('in'); }, 280);
   }
-  $('peek').onclick = () => showPage(0);
+  let endeGezaehlt = -1;
+  $('peek').onclick = () => { const b = BOOKS[current]; zaehle('leseprobe/' + b.slug, 'Leseprobe geöffnet: ' + b.title); showPage(0); };
   $('pprev').onclick = () => turn(-1); $('pnext').onclick = () => turn(1);
   $('pback').onclick = showCover;
   $('rsheet').onclick = () => card.classList.toggle('big');
