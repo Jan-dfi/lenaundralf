@@ -6,84 +6,145 @@
   <title>Datenschutz – Lena &amp; Jan Bücher</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="img/logo.png?v=2">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <style>
+    .sub-hero {
+      padding: 124px clamp(20px, 5vw, 72px) 48px;
+      border-bottom: 1px solid var(--line);
+      background: radial-gradient(ellipse 65% 80% at 85% 20%, rgba(230, 184, 92, 0.08), transparent 65%), var(--bg);
+    }
+    .sub-hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+      line-height: 1.06;
+      margin: 8px 0 12px;
+    }
+    .sub-hero p { color: var(--ink-muted); margin: 0; font-size: 1rem; }
+    .sub-main { padding: 52px clamp(20px, 5vw, 72px) 84px; }
+    .sub-wrap { max-width: 920px; margin: 0 auto; }
+    .legal-box {
+      padding: clamp(26px, 4vw, 44px);
+      border-radius: 18px;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+    }
+    .legal-box h2 {
+      font-family: var(--serif);
+      font-size: 1.32rem;
+      margin: 30px 0 10px;
+      color: var(--gold);
+    }
+    .legal-box h2:first-child { margin-top: 0; }
+    .legal-box p, .legal-box address, .legal-box li {
+      font-style: normal;
+      color: var(--ink-muted);
+      line-height: 1.68;
+      font-size: 0.95rem;
+    }
+    .legal-box p { margin: 0 0 12px; }
+    .legal-box strong { color: var(--ink); }
+    .legal-box a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+    .legal-box ul { margin: 8px 0 14px; padding-left: 22px; }
+    .legal-box li { margin-bottom: 4px; }
+    .highlight {
+      padding: 18px 22px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-line);
+      margin: 12px 0 16px;
+    }
+    .highlight p { margin: 0; color: var(--ink); }
+  </style>
   <script>/* Besuche aus der TikTok-App als TikTok zählen (deren Browser sendet oft keine Herkunft) */
   if (!document.referrer && /musical_ly|BytedanceWebview|TikTok|trill_/i.test(navigator.userAgent)) window.goatcounter = { referrer: 'https://www.tiktok.com/' };</script>
   <script data-goatcounter="https://lenajan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
-<header class="hero hero-small">
-  <div class="wrap">
-    <div class="topnav">
-      <a href="./">← Zur Startseite</a>
-      <nav><a href="impressum.html">Impressum</a></nav>
+  <header class="nav scrolled">
+    <a class="brand" href="./">
+      <img src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher">
+      <span class="brand-name">Lena &amp; Jan <i>Bücher</i></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="./#bibliothek">Bibliothek</a>
+      <a href="schichtdienst/">Gratis-Planer</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn-ghost" href="./" style="padding:7px 14px;font-size:0.8rem;">← Startseite</a>
     </div>
-    <img class="hero-logo" src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher" width="100" height="100">
-    <h1>Datenschutz</h1>
-    <p>Kurz gesagt: keine Cookies, kein Tracking.</p>
-  </div>
-</header>
+  </header>
 
-<main class="wrap">
- <div class="card text-card lift">
+  <section class="sub-hero">
+    <div class="sub-wrap">
+      <div class="sidebar-label" style="margin-bottom:6px;">Rechtliches</div>
+      <h1>Datenschutz</h1>
+      <p>Kurz gesagt: keine Cookies, kein Tracking.</p>
+    </div>
+  </section>
 
-  <h2>1. Verantwortlicher</h2>
-  <address>
-    Jan Hartmann<br>
-    c/o IP-Management #12125<br>
-    Ludwig-Erhard-Straße 18<br>
-    20459 Hamburg<br>
-    E-Mail: <a href="mailto:commerce_ki@icloud.com">commerce_ki@icloud.com</a>
-  </address>
+  <main class="sub-main">
+    <div class="sub-wrap">
+      <div class="legal-box">
+        <h2>1. Verantwortlicher</h2>
+        <address>
+          <strong>Jan Hartmann</strong><br>
+          c/o IP-Management #12125<br>
+          Ludwig-Erhard-Straße 18<br>
+          20459 Hamburg<br>
+          E-Mail: <a href="mailto:commerce_ki@icloud.com">commerce_ki@icloud.com</a>
+        </address>
 
-  <h2>2. Das Wichtigste in Kürze</h2>
-  <div class="highlight"><p>Diese Website verwendet <strong>keine Cookies</strong> und <strong>kein personenbezogenes Tracking</strong>. Für eine anonyme Besucherstatistik nutzen wir GoatCounter (siehe Abschnitt 4). Es gibt keine Werbenetzwerke und keine eingebetteten Inhalte Dritter (z. B. Videos oder Social-Media-Buttons). Alle Schriftarten werden direkt von dieser Website geladen, nicht von externen Servern. Es gibt kein Kontaktformular und keinen Newsletter.</p></div>
+        <h2>2. Das Wichtigste in Kürze</h2>
+        <div class="highlight"><p>Diese Website verwendet <strong>keine Cookies</strong> und <strong>kein personenbezogenes Tracking</strong>. Für eine anonyme Besucherstatistik nutzen wir GoatCounter (siehe Abschnitt 4). Es gibt keine Werbenetzwerke und keine eingebetteten Inhalte Dritter (z. B. Videos oder Social-Media-Buttons). Alle Schriftarten und Hintergrundmedien werden direkt von dieser Website geladen, nicht von externen Servern. Es gibt kein Kontaktformular und keinen Newsletter.</p></div>
 
-  <h2>3. Hosting durch GitHub Pages</h2>
-  <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website verarbeitet GitHub automatisch technische Daten, die Ihr Browser übermittelt (sogenannte Server-Logfiles), insbesondere:</p>
-  <ul>
-    <li>IP-Adresse</li>
-    <li>Datum und Uhrzeit des Zugriffs</li>
-    <li>aufgerufene Seite bzw. Datei</li>
-    <li>Browsertyp und -version, Betriebssystem</li>
-    <li>Referrer-URL (die zuvor besuchte Seite)</li>
-  </ul>
-  <p>Diese Daten sind technisch erforderlich, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website). Dabei kann eine Übermittlung in die USA stattfinden. Diese stützt sich auf das EU-US Data Privacy Framework bzw. auf Standardvertragsklauseln der EU-Kommission. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+        <h2>3. Hosting durch GitHub Pages</h2>
+        <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website verarbeitet GitHub automatisch technische Daten, die Ihr Browser übermittelt (sogenannte Server-Logfiles), insbesondere:</p>
+        <ul>
+          <li>IP-Adresse</li>
+          <li>Datum und Uhrzeit des Zugriffs</li>
+          <li>aufgerufene Seite bzw. Datei</li>
+          <li>Browsertyp und -version, Betriebssystem</li>
+          <li>Referrer-URL (die zuvor besuchte Seite)</li>
+        </ul>
+        <p>Diese Daten sind technisch erforderlich, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website). Dabei kann eine Übermittlung in die USA stattfinden. Diese stützt sich auf das EU-US Data Privacy Framework bzw. auf Standardvertragsklauseln der EU-Kommission. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 
-  <h2>4. Besucherstatistik mit GoatCounter</h2>
-  <p>Um zu erfahren, wie viele Menschen diese Website besuchen, welche Bücher angesehen werden und wie oft auf die Links zu Amazon geklickt wird, nutzen wir den Statistikdienst GoatCounter (<a href="https://www.goatcounter.com" target="_blank" rel="noopener">goatcounter.com</a>). GoatCounter setzt <strong>keine Cookies</strong> und speichert <strong>keine IP-Adressen</strong>. Erfasst werden nur: die aufgerufene Seite, welche Bücher und Leseproben angesehen und welche Filter, Suchbegriffe der Buchsuche oder Amazon-Links genutzt werden, die verweisende Website (z. B. Pinterest oder Google), Browser- und Betriebssystemtyp, Bildschirmgröße sowie das ungefähre Land. Um Mehrfachzählungen zu vermeiden, wird kurzzeitig ein anonymer Prüfwert gebildet, der nach spätestens 8 Stunden verworfen wird. Eine Zuordnung zu einzelnen Personen ist nicht möglich.</p>
-  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Reichweitenmessung). Sie können die Zählung verhindern, indem Sie in Ihrem Browser JavaScript oder Inhalte von gc.zgo.at blockieren (z. B. mit einem Werbeblocker). Weitere Informationen: <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">Datenschutzhinweise von GoatCounter</a>.</p>
+        <h2>4. Besucherstatistik mit GoatCounter</h2>
+        <p>Um zu erfahren, wie viele Menschen diese Website besuchen, welche Bücher angesehen werden und wie oft auf die Links zu Amazon geklickt wird, nutzen wir den Statistikdienst GoatCounter (<a href="https://www.goatcounter.com" target="_blank" rel="noopener">goatcounter.com</a>). GoatCounter setzt <strong>keine Cookies</strong> und speichert <strong>keine IP-Adressen</strong>. Erfasst werden nur: die aufgerufene Seite, welche Bücher und Leseproben angesehen und welche Filter, Suchbegriffe der Buchsuche oder Amazon-Links genutzt werden, die verweisende Website (z. B. Pinterest oder Google), Browser- und Betriebssystemtyp, Bildschirmgröße sowie das ungefähre Land. Um Mehrfachzählungen zu vermeiden, wird kurzzeitig ein anonymer Prüfwert gebildet, der nach spätestens 8 Stunden verworfen wird. Eine Zuordnung zu einzelnen Personen ist nicht möglich.</p>
+        <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Reichweitenmessung). Sie können die Zählung verhindern, indem Sie in Ihrem Browser JavaScript oder Inhalte von gc.zgo.at blockieren (z. B. mit einem Werbeblocker). Weitere Informationen: <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">Datenschutzhinweise von GoatCounter</a>.</p>
 
-  <h2>5. Links zu Amazon und anderen Websites</h2>
-  <p>Diese Website enthält Links zu Amazon und ggf. anderen externen Websites. Erst wenn Sie einen solchen Link anklicken, werden Sie auf die Website des jeweiligen Anbieters weitergeleitet. Ab dann gelten dessen Datenschutzbestimmungen. Beim bloßen Besuch dieser Website werden keine Daten an Amazon übertragen.</p>
+        <h2>5. Links zu Amazon und anderen Websites</h2>
+        <p>Diese Website enthält Links zu Amazon und ggf. anderen externen Websites. Erst wenn Sie einen solchen Link anklicken, werden Sie auf die Website des jeweiligen Anbieters weitergeleitet. Ab dann gelten dessen Datenschutzbestimmungen. Beim bloßen Besuch dieser Website werden keine Daten an Amazon übertragen.</p>
 
-  <h2>6. Kontakt per E-Mail</h2>
-  <p>Wenn Sie uns per E-Mail kontaktieren, verarbeiten wir Ihre Angaben (E-Mail-Adresse, Inhalt der Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (bei vertragsbezogenen Anfragen) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung). Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+        <h2>6. Kontakt per E-Mail</h2>
+        <p>Wenn Sie uns per E-Mail kontaktieren, verarbeiten wir Ihre Angaben (E-Mail-Adresse, Inhalt der Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (bei vertragsbezogenen Anfragen) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung). Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
 
-  <h2>7. Ihre Rechte</h2>
-  <p>Sie haben jederzeit das Recht auf:</p>
-  <ul>
-    <li>Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
-    <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
-    <li>Löschung (Art. 17 DSGVO)</li>
-    <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
-    <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
-    <li>Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO)</li>
-  </ul>
-  <p>Wenden Sie sich dazu einfach per E-Mail an uns. Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</p>
+        <h2>7. Ihre Rechte</h2>
+        <p>Sie haben jederzeit das Recht auf:</p>
+        <ul>
+          <li>Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
+          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+          <li>Löschung (Art. 17 DSGVO)</li>
+          <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO)</li>
+        </ul>
+        <p>Wenden Sie sich dazu einfach per E-Mail an uns. Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</p>
 
-  <h2>8. Stand</h2>
-  <p>November 2026</p>
- </div>
-</main>
+        <h2>8. Stand</h2>
+        <p>Dezember 2026</p>
+      </div>
+    </div>
+  </main>
 
-<footer class="site-footer">
-  <div class="wrap">
+  <footer class="footer">
     <span>© 2026 Lena &amp; Jan Bücher</span>
-    <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
-  </div>
-</footer>
+    <nav aria-label="Rechtliches">
+      <a href="./">Startseite</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </footer>
 
 </body>
 </html>

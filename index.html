@@ -386,6 +386,24 @@
      "position": 19,
      "item": {
       "@type": "Book",
+      "name": "Abschied in deinen Worten",
+      "author": {
+       "@type": "Person",
+       "name": "Jan Hartmann"
+      },
+      "description": "Die Trauerrede für Vater oder Mutter",
+      "image": "https://xn--lena-jan-bcher-psb.de/img/trauerrede.jpg",
+      "inLanguage": "de",
+      "url": "https://www.amazon.de/dp/B0HV2QDKGG",
+      "bookFormat": "https://schema.org/Paperback",
+      "numberOfPages": 108
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "Book",
       "name": "Mädels, so einen kennt ihr auch",
       "author": {
        "@type": "Person",
@@ -402,7 +420,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 20,
+     "position": 21,
      "item": {
       "@type": "Book",
       "name": "Was er sich dabei denkt",
@@ -418,6 +436,42 @@
       "numberOfPages": 104,
       "isbn": "979-8165311079"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "item": {
+      "@type": "Book",
+      "name": "Mein Notfallordner zum Ausfüllen",
+      "author": {
+       "@type": "Person",
+       "name": "Jan Hartmann"
+      },
+      "description": "Alles Wichtige für den Ernstfall an einem Ort · DIN A4",
+      "image": "https://xn--lena-jan-bcher-psb.de/img/notfallordner.jpg",
+      "inLanguage": "de",
+      "url": "https://www.amazon.de/dp/B0HTCTQ1KD",
+      "bookFormat": "https://schema.org/Paperback",
+      "numberOfPages": 132
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "item": {
+      "@type": "Book",
+      "name": "Sparen zum Ausmalen",
+      "author": {
+       "@type": "Person",
+       "name": "Jan Hartmann"
+      },
+      "description": "63 Sparkarten, 24 Sparbilder & 20 Sparchallenges",
+      "image": "https://xn--lena-jan-bcher-psb.de/img/sparen-zum-ausmalen.jpg",
+      "inLanguage": "de",
+      "url": "https://www.amazon.de/dp/B0HV2Y2KJH",
+      "bookFormat": "https://schema.org/Paperback",
+      "numberOfPages": 122
+     }
     }
    ]
   }
@@ -425,363 +479,177 @@
 }
   </script>
   <link rel="icon" href="img/logo.png?v=2">
-  <link rel="stylesheet" href="regal.css?v=6">
-  <script>document.documentElement.classList.add('js')</script>
-
+  <link rel="stylesheet" href="styles.css?v=1">
   <script>/* Besuche aus der TikTok-App als TikTok zählen (deren Browser sendet oft keine Herkunft) */
   if (!document.referrer && /musical_ly|BytedanceWebview|TikTok|trill_/i.test(navigator.userAgent)) window.goatcounter = { referrer: 'https://www.tiktok.com/' };</script>
   <script data-goatcounter="https://lenajan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
-<header class="head">
-  <div class="brand">
-    <a class="logo" href="./"><img src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher" width="58" height="58"><div><h1>Lena &amp; Jan <i>Bücher</i></h1><small>Bücher, die Spaß machen und weiterhelfen</small></div></a>
-    <div class="social">
-      <a class="tt" href="https://www.tiktok.com/@lena_jan_buecher" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.8 5.8 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg>TikTok</a>
-      <a class="pi" href="https://de.pinterest.com/LenaJanBu/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.8 0 1.2.6 1.2 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.2-4.5 4.4 0 .9.3 1.8.7 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.1.2-.3.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.3-5.9 6.5-5.9 3.4 0 6 2.4 6 5.6 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6A10 10 0 1 0 12 2z"/></svg>Pinterest</a>
+  <!-- FLOATING NAVIGATION -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top">
+      <img src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher">
+      <span class="brand-name">Lena &amp; Jan <i>Bücher</i></span>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#bibliothek">Bibliothek</a>
+      <a href="#bibliothek" data-jump-tab="ebook">Kindle E-Books</a>
+      <a href="schichtdienst/">Gratis-Planer</a>
+      <a href="#ueber">Über uns</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="navSearchBtn" title="Bücher durchsuchen" aria-label="Bücher durchsuchen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+      </button>
+      <a class="icon-btn" href="https://www.tiktok.com/@lena_jan_buecher" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.8 5.8 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://de.pinterest.com/LenaJanBu/" target="_blank" rel="noopener" title="Pinterest" aria-label="Pinterest">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.8 0 1.2.6 1.2 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.2-4.5 4.4 0 .9.3 1.8.7 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.1.2-.3.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.3-5.9 6.5-5.9 3.4 0 6 2.4 6 5.6 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6A10 10 0 1 0 12 2z"/></svg>
+      </a>
     </div>
-  </div>
-  <nav class="pills" aria-label="Bücher filtern">
-    <button class="pill on" data-f="alle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Alle</button>
-    <button class="pill" data-f="Lena Lindner">Lena Lindner</button>
-    <button class="pill" data-f="Jan Hartmann">Jan Hartmann</button>
-    <button class="pill" data-f="kinder">Für Kinder</button>
-    <button class="pill" data-f="erwachsene">Für Erwachsene</button>
-  </nav>
-</header>
+  </header>
 
-<main>
-
-  <!-- ===== REGAL (wird von regal.js aus den Buchkarten unten gebaut) ===== -->
-  <div class="case" id="regal"></div>
-
-  <!-- ===== BÜCHER =====
-       Pro Buch eine Buchkarte (article, Klasse "book") unter der passenden Rubrik (h3, Klasse "category").
-       Veröffentlicht:  a class="btn" mit href="https://www.amazon.de/dp/ASIN?maas=…" (Attribution-Tag Homepage, siehe amazon-ads/attribution-tags.md)  – Text „Bei Amazon ansehen“
-       Noch nicht:      span class="btn btn-soon" – Text „Bald erhältlich“
-       Zielgruppe:      data-fuer="kinder" oder "erwachsene" am article (für die Filter)
-       Leseprobe:       data-vorschau="6" am article, Seitenbilder in vorschau/<cover-name>/1.jpg … 6.jpg
-       Buchdaten:       dl class="facts" mit Seiten, Format, Für, Erschienen, ISBN (erscheint in der Leseansicht)
-       Ohne Amazon-Link wird das Buch nicht angezeigt – sobald der Link drin ist, steht es im Regal.
-       Cover-Bilder mit width/height angeben (Seitenverhältnis fürs Regal).
-       Danach tools/website_jsonld.py ausführen.
-  -->
-  <section id="buecher" class="katalog">
-    <h2 class="sr-only">Unsere Bücher</h2>
-
-    <h3 class="category">Advent &amp; Winter</h3>
-    <p class="category-sub">Rätseln, Basteln und Vorlesen bis Heiligabend</p>
-    <div class="books">
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/advents-duell.jpg?v=2" alt="Cover: Das große Advents-Duell" width="600" height="600" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Das große Advents-Duell</h4>
-        <p class="meta">24 Tage Rätselspaß · Enkel &amp; Großeltern</p>
-        <p>Jeden Tag im Dezember treten Enkelkind und Oma oder Opa gegeneinander an – mit Quizfragen, Geheimschrift, Labyrinth-Rennen, Punktetabelle und Siegerurkunde.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>82</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 21,6 cm</dd></div><div><dt>Für</dt><dd>Kinder und Großeltern</dd></div><div><dt>Erschienen</dt><dd>5. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8176828450</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HM1RHVXY?maas=maas_adg_B18B354329A04F2F7DAED899919239D7_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/emil.jpg" alt="Cover: Emil und die verschwundenen Wunschzettel" width="600" height="790" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Emil und die verschwundenen Wunschzettel</h4>
-        <p class="meta">Adventsabenteuer · 5–7 Jahre</p>
-        <p>Ein Adventsabenteuer mit 24 Geschichten und Rätseln: Emil macht sich auf die Suche nach den verschwundenen Wunschzetteln – jeden Tag ein Stück weiter bis Heiligabend.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>103</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Kinder von 5 bis 7 Jahren</dd></div><div><dt>Erschienen</dt><dd>9. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8176980806</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HMJ537G8?maas=maas_adg_0166E35D4D12B2B1D08054E97B6407DA_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/winterbuch.jpg" alt="Cover: Mein großes Winter-Mitmachbuch" width="600" height="776" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Mein großes Winter-Mitmachbuch</h4>
-        <p class="meta">Rätseln · Basteln · Backen · Entdecken · 6–10 Jahre</p>
-        <p>Über 100 Seiten Winterspaß mit Pinguin Pingo: Labyrinthe, Sudoku, Fehlerbilder, Bastelvorlagen, Rezepte, Experimente und Ausmalbilder.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>118</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Kinder von 6 bis 10 Jahren</dd></div><div><dt>Erschienen</dt><dd>28. September 2026</dd></div><div><dt>ISBN</dt><dd>979-8177676869</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HLBGFW8G?maas=maas_adg_010495DE6D463A83A7828E6872FBD930_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-    </div>
-
-    <h3 class="category">Ausmalen</h3>
-    <p class="category-sub">Für kleine und große Künstler</p>
-    <div class="books">
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/weihnachts-malbuch.jpg" alt="Cover: Mein buntes Weihnachts-Malbuch" width="541" height="700" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Mein buntes Weihnachts-Malbuch</h4>
-        <p class="meta">60 Weihnachtsmotive · mit Farbvorlage · ab 3 Jahren</p>
-        <p>Weihnachtsmann, Rudolf, Schneemann und Lebkuchenhaus: dicke Linien und große Flächen für kleine Maler – auf jeder Seite zeigt ein kleines Farbbild, wie das Motiv aussehen könnte.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>128</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Kinder ab 3 Jahren</dd></div><div><dt>Erschienen</dt><dd>18. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8163102846</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HNGGCLXD?maas=maas_adg_B61B3F1C8EF11DF0C9E494AE5DE98AA4_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/weiterzeichnen.jpg" alt="Cover: Ausmalen und Weiterzeichnen – Das Malbuch mit Funki dem Drachen" width="541" height="700" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Ausmalen und Weiterzeichnen</h4>
-        <p class="meta">Das Malbuch mit Funki dem Drachen · ab 5 Jahren</p>
-        <p>Jedes Bild ist nur halb fertig – den Rest zeichnen Kinder selbst: 40 halbe Bilder zum Ausmalen, Weiterzeichnen und Erfinden, begleitet vom kleinen Drachen Funki.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>92</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Kinder ab 5 Jahren</dd></div><div><dt>Erschienen</dt><dd>18. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8163289981</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HNGPXCD2?maas=maas_adg_D52471D6711F6261206C9E4C9946C2F0_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/berufe-ausmalbuch.jpg" alt="Cover: Wenn ich groß bin – Mein Berufe-Ausmalbuch" width="600" height="776" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Wenn ich groß bin – Mein Berufe-Ausmalbuch</h4>
-        <p class="meta">60 Berufe zum Ausmalen · ab 4 Jahren</p>
-        <p>Von der Tierärztin bis zum Astronauten: 60 Berufe zum Ausmalen, jeder mit einem kurzen, kindgerechten Satz, was man dort eigentlich macht.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>122</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Kinder ab 4 Jahren</dd></div><div><dt>Erschienen</dt><dd>13. September 2026</dd></div><div><dt>ISBN</dt><dd>979-8173849106</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HJWJCMRL?maas=maas_adg_D308DDB782A5115E6DC4A91114FFDBCA_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/kleine-auszeit.jpg" alt="Cover: Kleine Auszeit – Das Wohlfühl-Ausmalbuch für Erwachsene" width="541" height="700" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Kleine Auszeit</h4>
-        <p class="meta">Das Wohlfühl-Ausmalbuch für Erwachsene</p>
-        <p>40 filigrane Motive zum Entspannen: Blüten, Tiere in der Natur, gemütliche Rückzugsorte und Mandalas – einseitig bedruckt, im Großformat, mit Stiftetest und Farbpalette.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>92</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>15. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8142997111</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HRSPWF1Q?maas=maas_adg_625C28E078BFE00A995F39EC8C2451FB_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-    </div>
-
-    <h3 class="category">Rätsel &amp; Denksport</h3>
-    <p class="category-sub">Knobeln, Raten und Gedächtnistraining – für Groß und Klein</p>
-    <div class="books">
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/senioren-raetsel.jpg" alt="Cover: Denksport &amp; Rätselspaß für Senioren im Großdruck" width="541" height="700" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Denksport &amp; Rätselspaß für Senioren</h4>
-        <p class="meta">Das große Nostalgie-Aktivitätsbuch · Großdruck</p>
-        <p>Über 100 Übungen aus den 50er bis 70er Jahren in extragroßer Schrift: Wortsuche, Sprichwörter, Schlager-Quiz, Kreuzworträtsel und Erinnerungsfragen – mit Lösungsteil im Großdruck.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>136</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21,6 × 27,9 cm</dd></div><div><dt>Für</dt><dd>Seniorinnen und Senioren</dd></div><div><dt>Erschienen</dt><dd>15. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8143010604</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HRSYX1MP?maas=maas_adg_EDDE1833C209C8B943C0C0FD68D23CCF_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="kinder">
-        <div class="cover"><img src="img/reise-duell.jpg" alt="Cover: Das große Reise-Duell" width="600" height="600" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Das große Reise-Duell</h4>
-        <p class="meta">Rückbank vs. Vordersitz · 32 Auto- und Ferien-Duelle</p>
-        <p>Schluss mit „Wann sind wir endlich da?“: Team Rückbank gegen Team Vordersitz: 32 Duell-Doppelseiten in 5 Reise-Etappen, von der Abfahrt bis zum Finale am Campingplatz – fair für Kinder und Erwachsene, der Fahrer bleibt Schiedsrichter.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>84</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>21 × 21 cm</dd></div><div><dt>Für</dt><dd>Kinder von 7–14 und Eltern</dd></div><div><dt>Erschienen</dt><dd>23. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8145348255</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HSS2Y7N9?maas=maas_adg_D237BC8A0F7916679EDEBB880D385148_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-    </div>
-
-    <h3 class="category">Ratgeber</h3>
-    <p class="category-sub">Verständlich und Schritt für Schritt – für Beruf und Alltag</p>
-    <div class="books">
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/ki-fuer-einsteiger.jpg?v=2" alt="Cover: KI für Einsteiger" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>KI für Einsteiger</h4>
-        <p class="meta">KI im Alltag – ChatGPT &amp; Co. sinnvoll nutzen</p>
-        <p>Schritt für Schritt und ohne Vorwissen: Wie ChatGPT, Gemini und Co. im Alltag helfen – mit 30 Prompt-Vorlagen und einem ganzen Kapitel zum Schutz vor Betrug.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>172</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>3. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8177666587</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HLWLWWVT?maas=maas_adg_8B717F6D4C1BFA4F46E4BC242EED70C7_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/kleiner-wohnen-im-alter.jpg" alt="Cover: Kleiner wohnen im Alter" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Kleiner wohnen im Alter</h4>
-        <p class="meta">Den Haushalt verkleinern, den Umzug planen und gut ankommen</p>
-        <p>Vom ersten Gedanken bis zu den ersten Wochen im neuen Zuhause: Wohnformen vergleichen, Kosten und Fristen im Blick behalten, Erinnerungen bewahren – mit 22 Tabellen und sechs Arbeitsblättern.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>142</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>13. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8161072561</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HMYCT6KD?maas=maas_adg_01B21C28BB0ED7C70A285F69D56167BA_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/balkon-ernte.jpg" alt="Cover: Balkon-Ernte" width="600" height="900" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Balkon-Ernte</h4>
-        <p class="meta">Anbauen, ernten, haltbar machen</p>
-        <p>Gemüse, Obst und Kräuter auf wenigen Quadratmetern – mit Pflanzplänen, Steckbriefen, Haltbar-Matrix und 26 Mini-Rezepten für kleine Mengen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>240</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>13. Oktober 2026</dd></div><div><dt>ISBN</dt><dd>979-8178891100</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HMY3DR8V?maas=maas_adg_E929A88B6164032464CADC669AA3FBE3_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/welpenerziehung.jpg?v=2" alt="Cover: Welpenerziehung für Berufstätige" width="600" height="900" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Welpenerziehung für Berufstätige</h4>
-        <p class="meta">Der alltagstaugliche Fahrplan für Homeoffice &amp; Hybrid</p>
-        <p>Struktur statt Zufall: Schritt für Schritt durch das erste Welpenjahr – ohne den Job aufzugeben.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>96</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>12. September 2026</dd></div><div><dt>ISBN</dt><dd>979-8173627902</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HJVPP5KT?maas=maas_adg_81592C844500019DC6650F959994C24E_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/haushaltsaufloesung.jpg?v=2" alt="Cover: Haushaltsauflösung und Erbe" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Haushaltsauflösung und Erbe</h4>
-        <p class="meta">Schritt für Schritt durch den Nachlass</p>
-        <p>Die Wohnung eines geliebten Menschen auflösen – ohne Überforderung und teure Fristversäumnisse: von den ersten 72 Stunden über Fristen und Erbrecht bis zur Wohnungsübergabe, mit Checklisten und Vorlagen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>172</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>2. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8167344457</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HQ5CWDXD?maas=maas_adg_16B321D831E6AC78489906716ACFE7D9_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/fahrradpendeln.jpg" alt="Cover: Dein Arbeitsweg auf zwei Rädern" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Dein Arbeitsweg auf zwei Rädern</h4>
-        <p class="meta">Fahrradpendeln in vier Wochen ausprobieren</p>
-        <p>Mit dem Rad zur Arbeit, aber wo anfangen? In vier flexiblen Wochen von der Idee zur eigenen Routine – mit dem Rad, das du schon hast: Route, Kleidung, Tasche, Ankommen im Büro und Plan B.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>188</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>8. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8165665349</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HQY4ZCF3?maas=maas_adg_5F1C17FBC7C17B6075E3E4C4EDAF7642_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/adhs-beruf.jpg?v=2" alt="Cover: ADHS im Berufsalltag" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>ADHS im Berufsalltag</h4>
-        <p class="meta">Ratgeber für Erwachsene</p>
-        <p>Mit Struktur, Fokus und den richtigen Gesprächen im Job ankommen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>126</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>5. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8167354760</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HQKC95LQ?maas=maas_adg_CAFBAEC189C0E8A59B2ADA7D5A2C161C_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-fuer="erwachsene">
-        <div class="cover"><img src="img/bauabnahme.jpg" alt="Cover: Die Bauabnahme für Bauherren" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Die Bauabnahme für Bauherren</h4>
-        <p class="meta">Praxis-Ratgeber für Bauherren</p>
-        <p>Mängel erkennen, Protokolle führen und Rechte durchsetzen: typische Baumängel entlarven, Bauträger-Fallen abwehren und Mängelansprüche sichern.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>176</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erscheint</dt><dd>in Kürze</dd></div></dl>
-        <span class="btn btn-soon">Bald erhältlich</span>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/kollegen-zum-chef.jpg?v=2" alt="Cover: Vom Kollegen zum Chef" width="600" height="899" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Vom Kollegen zum Chef</h4>
-        <p class="meta">Der 90-Tage-Fahrplan für neue Führungskräfte</p>
-        <p>Wie du dir ab Tag 1 natürlichen Respekt verschaffst, das Kumpel-Dilemma löst und souverän führst – auch wenn dein Team älter oder erfahrener ist. Mit Gesprächsleitfäden und Vorlagen zum Ausfüllen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>124</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>23. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8145353068</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HSSZLR4N?maas=maas_adg_38FEF93CCBB8088F33A6F0CABD5821B4_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/familienbriefe.jpg" alt="Cover: Alte Familienbriefe entziffern" width="600" height="899" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Alte Familienbriefe entziffern</h4>
-        <p class="meta">Kurrent und Sütterlin lesen lernen</p>
-        <p>Postkarten und Briefe der Großeltern endlich lesen: Schritt für Schritt vom vertrauten Namen zum ganzen Brief – mit Buchstabenübungen, Familienbriefen zum Üben, Originalbriefen und allen Lösungen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>98</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>29. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8147129289</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HT8WQ99M?maas=maas_adg_B7F96CC0097ED19E1CF3227C65C2429D_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-fuer="erwachsene">
-        <div class="cover"><img src="img/trauerrede.jpg" alt="Cover: Abschied in deinen Worten" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Abschied in deinen Worten</h4>
-        <p class="meta">Die Trauerrede für Vater oder Mutter</p>
-        <p>Die Trauerrede selbst schreiben und halten – mit Erinnerungs-Fragebogen, Lückentext-System und 10 Redegerüsten.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>108</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erscheint</dt><dd>in Kürze</dd></div></dl>
-        <span class="btn btn-soon">Bald erhältlich</span>
-      </article>
-      <article class="book" data-fuer="erwachsene">
-        <div class="cover"><img src="img/schichtdienst.jpg" alt="Cover: Der Schichtdienst-Kompass" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Der Schichtdienst-Kompass</h4>
-        <p class="meta">Das Praxis-Handbuch für Wechselschicht</p>
-        <p>Was passt zwischen Nachtdienst und Familienfrühstück? Vier Musterpläne zeigen, wie du Schlaf, Mahlzeiten und Freizeit auf deine Schichten abstimmst. Mit zehn Arbeitsblättern, drei Extras und einem digitalen Planer für Schichtfolgen über sieben Tage hinaus.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>130</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erscheint</dt><dd>in Kürze</dd></div></dl>
-        <span class="btn btn-soon">Bald erhältlich</span>
-      </article>
-
-    </div>
-
-    <h3 class="category">Humor</h3>
-    <p class="category-sub">Mit einem Augenzwinkern über Männer und Frauen</p>
-    <div class="books">
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/maedels.jpg" alt="Cover: Mädels, so einen kennt ihr auch" width="600" height="900" loading="lazy"></div>
-        <p class="by">Lena Lindner</p>
-        <h4>Mädels, so einen kennt ihr auch</h4>
-        <p class="meta">Zum Schmunzeln und Weiterreichen</p>
-        <p>Von Datingprofilen, großen Worten und plötzlicher Funkstille – das Buch für alle, die ihn auch schon mal getroffen haben.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>92</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>29. September 2026</dd></div><div><dt>ISBN</dt><dd>979-8175565820</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HLHQ8ZGF?maas=maas_adg_1B038DD0B036ECF6CC8F81801CBD96DE_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-      <article class="book" data-vorschau="6" data-fuer="erwachsene">
-        <div class="cover"><img src="img/was-er-sich-dabei-denkt.jpg" alt="Cover: Was er sich dabei denkt" width="600" height="900" loading="lazy"></div>
-        <p class="by">Jan Hartmann</p>
-        <h4>Was er sich dabei denkt</h4>
-        <p class="meta">Der Männer-Übersetzer fürs Dating</p>
-        <p>Er schreibt „Na, alles gut?“ und hat vorher sieben Minuten über ein Ausrufezeichen nachgedacht. Ein Mann öffnet die Tür zu seinem Kopf – zum Lachen, Wiedererkennen und Weiterreichen.</p>
-        <dl class="facts"><div><dt>Seiten</dt><dd>104</dd></div><div><dt>Ausgabe</dt><dd>Taschenbuch</dd></div><div><dt>Format</dt><dd>15,2 × 22,9 cm</dd></div><div><dt>Für</dt><dd>Erwachsene</dd></div><div><dt>Erschienen</dt><dd>8. November 2026</dd></div><div><dt>ISBN</dt><dd>979-8165311079</dd></div></dl>
-        <a class="btn" href="https://www.amazon.de/dp/B0HQYCDXCW?maas=maas_adg_F15BBC548378A791EDE34D22E8AF8B2F_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Bei Amazon ansehen</a>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- ===== ÜBER UNS ===== -->
-  <section class="about" id="ueber">
-    <div>
-      <h2>Über uns</h2>
-      <p>Wir schreiben Bücher, die man nicht nur liest, sondern benutzt: zum Rätseln mit den Enkeln, zum Basteln an Schneetagen, zum Planen des ersten Balkonbeets oder für den ersten Chat mit einer KI.</p>
-      <p>Auf <a href="https://www.tiktok.com/@lena_jan_buecher" target="_blank" rel="noopener">TikTok</a> blättern wir durch unsere Bücher, auf <a href="https://de.pinterest.com/LenaJanBu/" target="_blank" rel="noopener">Pinterest</a> gibt es Pinnwände voller Ideen. Fragen oder Wünsche? Die Kontaktdaten stehen im <a href="impressum.html">Impressum</a>.</p>
-    </div>
-    <div>
-      <div class="mono" aria-hidden="true">L</div>
-      <h3>Lena Lindner</h3>
-      <p>Rätsel- und Mitmachbücher für Kinder, Familien und Großeltern – und Ratgeber für Balkon und Hund.</p>
-      <div class="tags"><span>Advent</span><span>Winter</span><span>Ausmalen</span><span>Rätsel</span><span>Garten</span><span>Humor</span></div>
-    </div>
-    <div>
-      <div class="mono" aria-hidden="true">J</div>
-      <h3>Jan Hartmann</h3>
-      <p>Verständliche Ratgeber für den Alltag – ohne Fachchinesisch, Schritt für Schritt. Und ein Buch, das verrät, was Männer sich beim Dating eigentlich denken.</p>
-      <div class="tags"><span>Ratgeber</span><span>Beruf</span><span>Technik</span><span>Wohnen</span><span>Humor</span></div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <span>© 2026 Lena &amp; Jan Bücher</span>
-  <nav aria-label="Rechtliches und Kanäle"><a href="https://www.tiktok.com/@lena_jan_buecher" target="_blank" rel="noopener">TikTok</a><a href="https://de.pinterest.com/LenaJanBu/" target="_blank" rel="noopener">Pinterest</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
-</footer>
-
-<button class="fab" id="fabZoom" title="Größere Cover" aria-label="Größere Cover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
-<input class="search" id="q" type="search" placeholder="Titel oder Thema suchen …" aria-label="Bücher durchsuchen">
-<button class="fab" id="fabSearch" title="Suchen" aria-label="Suchen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></button>
-
-<div class="reader" id="reader" aria-hidden="true">
-  <article class="card" role="dialog" aria-modal="true" aria-labelledby="rtitle">
-    <button class="close" id="close" aria-label="Schließen">×</button>
-    <div class="stage">
-      <div class="cover-view" id="rcover"><div class="book3d"><img id="rimg" alt=""><div class="pages"></div></div>
-        <button class="peek" id="peek" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="peektxt">Blick ins Buch</span></button></div>
-      <div class="viewer" id="rview" hidden>
-        <div class="sheet" id="rsheet" title="Zum Vergrößern klicken"><img id="pimg" alt=""></div>
-        <div class="pnav"><button id="pprev" aria-label="Vorherige Seite">‹</button><div class="dots" id="pdots"></div><button id="pnext" aria-label="Nächste Seite">›</button></div>
-        <button class="back2" id="pback">Zurück zum Cover</button>
+  <main id="top">
+    <!-- SECTION 1: GROSSES BEWEGTES HERO-BILD (6 FIXIERTE CINEMAGRAPHS) + KLEINER TEXT -->
+    <section class="hero">
+      <div class="hero-media" id="heroMedia">
+        <video class="hero-vid active" id="heroVidA" autoplay muted loop playsinline poster="hero/hero-3a-balkon.jpg" src="hero/hero-3a-balkon.mp4"></video>
+        <video class="hero-vid" id="heroVidB" muted loop playsinline preload="none"></video>
       </div>
-    </div>
-    <div class="info">
-      <div class="kick" id="rcat"></div><h2 id="rtitle"></h2><div class="by" id="rby"></div>
-      <div class="meta" id="rmeta"></div><p class="txt" id="rtxt"></p><dl class="rfacts" id="rfacts"></dl><div id="rbtn"></div>
-    </div>
-  </article>
-</div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-<script src="regal.js?v=8"></script>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1>Bücher, die man <em>nicht nur liest</em> – sondern erlebt.</h1>
+          <p class="hero-lead">
+            Rätsel- und Mitmachbücher für Kinder, Familien und Großeltern sowie verständliche Schritt-für-Schritt-Ratgeber für den Alltag – von Lena Lindner &amp; Jan Hartmann.
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <div class="scene-dots" id="sceneDots" role="tablist" aria-label="Hero-Szene wählen"></div>
+        <button class="video-toggle" id="videoToggle" type="button">❚❚ Pause</button>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERAKTIVE REITER-BIBLIOTHEK (ENTWURF 2 PRINZIP IN DUNKEL) -->
+    <section class="lib-sec" id="bibliothek">
+      <div class="wrap">
+        <div class="lib-layout">
+          <aside class="lib-sidebar" aria-label="Bücher-Themen wählen">
+            <div class="sidebar-label">Wofür suchst du ein Buch?</div>
+            <div class="cat-tabs" id="catTabs"></div>
+
+            <div class="sidebar-sub">
+              <div class="author-pills">
+                <button class="author-pill active" data-author="alle" type="button">Beide</button>
+                <button class="author-pill" data-author="Lena Lindner" type="button">Lena Lindner</button>
+                <button class="author-pill" data-author="Jan Hartmann" type="button">Jan Hartmann</button>
+              </div>
+              <div class="search-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+                <input class="search-input" id="gallerySearch" type="search" placeholder="Titel oder Thema suchen …" aria-label="Bücher durchsuchen">
+              </div>
+            </div>
+          </aside>
+
+          <div class="lib-main">
+            <div class="gallery" id="gallery"></div>
+          </div>
+        </div>
+
+        <!-- BALD ERHÄLTLICH -->
+        <div class="soon-band">
+          <div>
+            <div class="sidebar-label" style="margin-bottom:4px;">Demnächst</div>
+            <h3>Neu in Vorbereitung</h3>
+            <p style="margin-bottom:0;">
+              <em>Der Schichtdienst-Kompass</em> (Taschenbuch &amp; Kindle E-Book) und <em>Die Bauabnahme für Bauherren</em> erscheinen in Kürze.
+            </p>
+          </div>
+          <div class="soon-covers" id="soonCovers"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ÜBER UNS -->
+    <section class="sec" id="ueber">
+      <div class="wrap">
+        <div class="voices-grid">
+          <article class="voice-card lena">
+            <div class="voice-mono">L</div>
+            <h3>Lena Lindner</h3>
+            <p>Rätsel- und Mitmachbücher für Kinder, Familien und Großeltern, kreative Ausmalwelten, Humor zum Weiterreichen – und Ratgeber für Balkon &amp; Hund.</p>
+            <div class="voice-tags">
+              <span>Advent &amp; Winter</span><span>Ausmalen</span><span>Rätsel-Duelle</span><span>Senioren</span><span>Garten &amp; Hund</span><span>Humor</span>
+            </div>
+            <button class="voice-link" data-jump-author="Lena Lindner" type="button">Alle Bücher von Lena ansehen →</button>
+          </article>
+
+          <article class="voice-card jan">
+            <div class="voice-mono">J</div>
+            <h3>Jan Hartmann</h3>
+            <p>Verständliche Schritt-für-Schritt-Ratgeber ohne Fachchinesisch: für Beruf, Technik, Wohnen, Nachlass, historische Handschriften – und ein ehrlicher Männer-Übersetzer fürs Dating.</p>
+            <div class="voice-tags">
+              <span>Praxis-Ratgeber</span><span>Beruf &amp; Führung</span><span>KI &amp; Alltag</span><span>Wohnen &amp; Erbe</span><span>Handschriften</span>
+            </div>
+            <button class="voice-link" data-jump-author="Jan Hartmann" type="button">Alle Bücher von Jan ansehen →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Lena &amp; Jan Bücher</span>
+    <nav aria-label="Rechtliches und Kanäle">
+      <a href="https://www.tiktok.com/@lena_jan_buecher" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://de.pinterest.com/LenaJanBu/" target="_blank" rel="noopener">Pinterest</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </footer>
+
+  <!-- DARK LUXURY READER MODAL (DOUBLE-PAGE SPREAD) -->
+  <div class="modal" id="readerModal" aria-hidden="true">
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-close" id="modalClose" aria-label="Schließen">×</button>
+      <div class="modal-stage">
+        <div class="modal-cover-wrap" id="mCoverWrap">
+          <div class="modal-cover3d">
+            <img id="mCoverImg" src="" alt="">
+          </div>
+          <button class="btn-gold" id="mPeekBtn" type="button">Blick ins Buch</button>
+        </div>
+        <div class="modal-viewer" id="mViewerWrap" hidden>
+          <div class="spread-book" id="spreadBook"></div>
+          <div class="modal-pnav">
+            <button id="mPrev" aria-label="Vorherige Doppelseite">‹</button>
+            <div class="modal-dots" id="mDots"></div>
+            <button id="mNext" aria-label="Nächste Doppelseite">›</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;font-size:0.82rem;color:var(--ink-muted);">
+            <span id="mPageLabel"></span>
+            <button id="mBackCover" style="color:var(--gold);font-weight:800;" type="button">Zurück zum Cover</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-info">
+        <div class="m-cat" id="mCat"></div>
+        <h2 id="mTitle"></h2>
+        <div class="m-by" id="mBy"></div>
+        <div class="m-meta" id="mMeta"></div>
+        <p class="m-txt" id="mTxt"></p>
+        <dl class="modal-facts" id="mFacts"></dl>
+        <div id="mAction"></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="books.js?v=1"></script>
+  <script src="app.js?v=1"></script>
 </body>
 </html>

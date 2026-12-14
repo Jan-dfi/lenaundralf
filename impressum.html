@@ -6,107 +6,192 @@
   <title>Impressum – Lena &amp; Jan Bücher</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="img/logo.png?v=2">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <style>
+    .sub-hero {
+      padding: 124px clamp(20px, 5vw, 72px) 48px;
+      border-bottom: 1px solid var(--line);
+      background: radial-gradient(ellipse 65% 80% at 85% 20%, rgba(230, 184, 92, 0.08), transparent 65%), var(--bg);
+    }
+    .sub-hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+      line-height: 1.06;
+      margin: 8px 0 12px;
+    }
+    .sub-hero p { color: var(--ink-muted); margin: 0; font-size: 1rem; }
+    .sub-main { padding: 52px clamp(20px, 5vw, 72px) 84px; }
+    .sub-wrap { max-width: 980px; margin: 0 auto; }
+    .imp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .imp-card {
+      padding: 26px 28px;
+      border-radius: 16px;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .imp-card.wide { grid-column: 1 / -1; }
+    .imp-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      border-radius: 11px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-line);
+      color: var(--gold);
+      display: grid; place-items: center;
+    }
+    .imp-icon svg { width: 19px; height: 19px; fill: currentColor; }
+    .imp-card h2 {
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .imp-card p, .imp-card address {
+      font-style: normal;
+      color: var(--ink-muted);
+      margin: 0;
+      line-height: 1.62;
+      font-size: 0.94rem;
+    }
+    .imp-card strong { color: var(--ink); }
+    .imp-mail { color: var(--ink) !important; font-weight: 700; margin-bottom: 14px !important; }
+    .legal-box {
+      padding: 32px 34px;
+      border-radius: 18px;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+    }
+    .legal-box h2 {
+      font-family: var(--serif);
+      font-size: 1.28rem;
+      margin: 26px 0 8px;
+      color: var(--gold);
+    }
+    .legal-box h2:first-child { margin-top: 0; }
+    .legal-box p { color: var(--ink-muted); margin: 0; line-height: 1.68; font-size: 0.94rem; }
+    @media (max-width: 720px) {
+      .imp-grid { grid-template-columns: 1fr; }
+      .imp-card { padding: 22px 20px; }
+      .legal-box { padding: 24px 20px; }
+    }
+  </style>
   <script>/* Besuche aus der TikTok-App als TikTok zählen (deren Browser sendet oft keine Herkunft) */
   if (!document.referrer && /musical_ly|BytedanceWebview|TikTok|trill_/i.test(navigator.userAgent)) window.goatcounter = { referrer: 'https://www.tiktok.com/' };</script>
   <script data-goatcounter="https://lenajan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
-<header class="hero hero-small">
-  <div class="wrap">
-    <div class="topnav">
-      <a href="./">← Zur Startseite</a>
-      <nav><a href="datenschutz.html">Datenschutz</a></nav>
+  <header class="nav scrolled">
+    <a class="brand" href="./">
+      <img src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher">
+      <span class="brand-name">Lena &amp; Jan <i>Bücher</i></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="./#bibliothek">Bibliothek</a>
+      <a href="schichtdienst/">Gratis-Planer</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn-ghost" href="./" style="padding:7px 14px;font-size:0.8rem;">← Startseite</a>
     </div>
-    <img class="hero-logo" src="img/logo.png?v=2" alt="Logo Lena &amp; Jan Bücher" width="100" height="100">
-    <h1>Impressum</h1>
-    <p>Bücher von Lena Lindner &amp; Jan Hartmann</p>
-  </div>
-</header>
+  </header>
 
-<main class="wrap">
+  <section class="sub-hero">
+    <div class="sub-wrap">
+      <div class="sidebar-label" style="margin-bottom:6px;">Rechtliches</div>
+      <h1>Impressum</h1>
+      <p>Bücher von Lena Lindner &amp; Jan Hartmann</p>
+    </div>
+  </section>
 
-  <div class="imp-grid lift">
+  <main class="sub-main">
+    <div class="sub-wrap">
+      <div class="imp-grid">
+        <section class="imp-card wide">
+          <div class="imp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>
+          </div>
+          <div>
+            <h2>Angaben gemäß § 5 DDG</h2>
+            <address>
+              <strong>Jan Hartmann</strong><br>
+              c/o IP-Management #12125<br>
+              Ludwig-Erhard-Straße 18<br>
+              20459 Hamburg<br>
+              Deutschland
+            </address>
+          </div>
+        </section>
 
-    <section class="card imp-card imp-card-wide">
-      <div class="imp-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>
+        <section class="imp-card">
+          <div class="imp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" style="fill:none;"><path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <p class="imp-mail">commerce_ki@icloud.com</p>
+            <a class="btn-gold" href="mailto:commerce_ki@icloud.com">E-Mail schreiben</a>
+          </div>
+        </section>
+
+        <section class="imp-card">
+          <div class="imp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" style="fill:none;"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <h2>Wirtschafts-ID</h2>
+            <p>W-IdNr.: <strong>DE420350060-00001</strong></p>
+          </div>
+        </section>
+
+        <section class="imp-card wide">
+          <div class="imp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg>
+          </div>
+          <div>
+            <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+            <p>Jan Hartmann, c/o IP-Management #12125, Ludwig-Erhard-Straße 18, 20459 Hamburg</p>
+          </div>
+        </section>
+
+        <section class="imp-card wide">
+          <div class="imp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" style="fill:none;"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z" stroke="currentColor" stroke-width="2"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <h2>Zu den Büchern</h2>
+            <p>Die vorgestellten Bücher stammen von <strong>Lena Lindner</strong> und <strong>Jan Hartmann</strong> und werden über Amazon KDP vertrieben. Herausgeber ist Jan Hartmann (Anschrift siehe oben).</p>
+          </div>
+        </section>
       </div>
-      <div>
-        <h2>Angaben gemäß § 5 DDG</h2>
-        <address>
-          <strong>Jan Hartmann</strong><br>
-          c/o IP-Management #12125<br>
-          Ludwig-Erhard-Straße 18<br>
-          20459 Hamburg<br>
-          Deutschland
-        </address>
+
+      <div class="legal-box">
+        <h2>Verbraucherstreitbeilegung</h2>
+        <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+        <h2>Haftung für Links</h2>
+        <p>Diese Website und unsere Social-Media-Profile enthalten Links zu externen Websites Dritter (z. B. Amazon), auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
+
+        <h2>Geltungsbereich</h2>
+        <p>Dieses Impressum gilt für diese Website sowie für unsere Profile in sozialen Netzwerken, insbesondere Pinterest.</p>
       </div>
-    </section>
+    </div>
+  </main>
 
-    <section class="card imp-card">
-      <div class="imp-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-      </div>
-      <div>
-        <h2>Kontakt</h2>
-        <p class="imp-mail">commerce_ki@icloud.com</p>
-        <a class="btn" href="mailto:commerce_ki@icloud.com">E-Mail schreiben</a>
-      </div>
-    </section>
-
-    <section class="card imp-card">
-      <div class="imp-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2"/></svg>
-      </div>
-      <div>
-        <h2>Wirtschafts-ID</h2>
-        <p>W-IdNr.: <strong>DE420350060-00001</strong></p>
-      </div>
-    </section>
-
-    <section class="card imp-card imp-card-wide">
-      <div class="imp-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg>
-      </div>
-      <div>
-        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
-        <p>Jan Hartmann, c/o IP-Management #12125, Ludwig-Erhard-Straße 18, 20459 Hamburg</p>
-      </div>
-    </section>
-
-    <section class="card imp-card imp-card-wide">
-      <div class="imp-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/></svg>
-      </div>
-      <div>
-        <h2>Zu den Büchern</h2>
-        <p>Die vorgestellten Bücher stammen von <strong>Lena Lindner</strong> und <strong>Jan Hartmann</strong> und werden über Amazon KDP vertrieben. Herausgeber ist Jan Hartmann (Anschrift siehe oben).</p>
-      </div>
-    </section>
-
-  </div>
-
-  <div class="card text-card">
-    <h2>Verbraucherstreitbeilegung</h2>
-    <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-
-    <h2>Haftung für Links</h2>
-    <p>Diese Website und unsere Social-Media-Profile enthalten Links zu externen Websites Dritter (z. B. Amazon), auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
-
-    <h2>Geltungsbereich</h2>
-    <p>Dieses Impressum gilt für diese Website sowie für unsere Profile in sozialen Netzwerken, insbesondere Pinterest.</p>
-  </div>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
+  <footer class="footer">
     <span>© 2026 Lena &amp; Jan Bücher</span>
-    <span><a href="./">Startseite</a><a href="datenschutz.html">Datenschutz</a></span>
-  </div>
-</footer>
+    <nav aria-label="Rechtliches">
+      <a href="./">Startseite</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </footer>
 
 </body>
 </html>
