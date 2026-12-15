@@ -124,15 +124,15 @@
   }
 
   const TABS = [
+    { key: 'alle', label: 'Alle Bücher' },
     { key: 'ratgeber', label: 'Praxis-Ratgeber' },
     { key: 'kinder', label: 'Kinder & Familie' },
     { key: 'ausmalen', label: 'Ausmalen & Kreativ' },
     { key: 'humor', label: 'Humor & Geschenk' },
-    { key: 'ebook', label: 'Kindle E-Books' },
-    { key: 'alle', label: 'Alle Bücher' }
+    { key: 'ebook', label: 'Kindle E-Books' }
   ];
 
-  let activeTab = 'ratgeber';
+  let activeTab = 'alle';
   let activeAuthor = 'alle';
   let searchQuery = '';
 
