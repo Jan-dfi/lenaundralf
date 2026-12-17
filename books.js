@@ -1007,5 +1007,45 @@ window.BOOKS = [
     ],
     "link": "https://www.amazon.de/dp/B0HV2Y2KJH",
     "slug": "sparen-zum-ausmalen"
+  },
+  {
+    "id": 25,
+    "cat": "Ratgeber",
+    "title": "Mein Ernährungs- & Symptom-Tagebuch zum Ausfüllen",
+    "by": "Jan Hartmann",
+    "meta": "60-Tage-Protokoll bei Unverträglichkeiten & Reizdarm",
+    "text": "Unverträglichkeiten, Reizdarm, Histamin, Laktose, Fruktose und Allergien systematisch erkennen: 60 großzügige Tages-Doppelseiten mit feiner 5-mm-Punktraster-Notizseite, 9 Wochen-Auswertungen, Auslöser-Matrix mit Ampel und Arztgespräch-Vorbereitung.",
+    "img": "img/ernaehrungs-symptom-tagebuch.jpg",
+    "ordner": "ernaehrungs-symptom-tagebuch",
+    "vorschau": 6,
+    "fuer": "erwachsene",
+    "facts": [
+      [
+        "Seiten",
+        "160"
+      ],
+      [
+        "Ausgabe",
+        "Taschenbuch"
+      ],
+      [
+        "Format",
+        "15,2 × 22,9 cm"
+      ],
+      [
+        "Für",
+        "Erwachsene"
+      ],
+      [
+        "Erschienen",
+        "17. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8153718903"
+      ]
+    ],
+    "link": "https://www.amazon.de/dp/B0HWMNP5MX",
+    "slug": "mein-ernaehrungs-symptom-tagebuch-zum-ausfuellen"
   }
 ];
