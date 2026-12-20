@@ -787,7 +787,7 @@ window.BOOKS = [
     "text": "Die Trauerrede selbst schreiben und halten – mit Erinnerungs-Fragebogen, Lückentext-System und 10 Redegerüsten.",
     "img": "img/trauerrede.jpg",
     "ordner": "trauerrede",
-    "vorschau": 0,
+    "vorschau": 6,
     "fuer": "erwachsene",
     "facts": [
       [
@@ -809,6 +809,10 @@ window.BOOKS = [
       [
         "Erschienen",
         "6. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8149516704"
       ]
     ],
     "link": "https://www.amazon.de/dp/B0HV2QDKGG",
@@ -823,12 +827,12 @@ window.BOOKS = [
     "text": "Was passt zwischen Nachtdienst und Familienfrühstück? Vier Musterpläne zeigen, wie du Schlaf, Mahlzeiten und Freizeit auf deine Schichten abstimmst. Mit zehn Arbeitsblättern, drei Extras und einem digitalen Planer für Schichtfolgen über sieben Tage hinaus.",
     "img": "img/schichtdienst.jpg",
     "ordner": "schichtdienst",
-    "vorschau": 0,
+    "vorschau": 6,
     "fuer": "erwachsene",
     "facts": [
       [
         "Seiten",
-        "130"
+        "128"
       ],
       [
         "Ausgabe",
@@ -843,11 +847,20 @@ window.BOOKS = [
         "Erwachsene"
       ],
       [
-        "Erscheint",
-        "in Kürze"
+        "Erschienen",
+        "14. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8152607161"
       ]
     ],
-    "link": "",
+    "link": "https://www.amazon.de/dp/B0HW4NJ3KX",
+    "ebook": {
+      "url": "https://www.amazon.de/dp/B0HW4J4RK5",
+      "price": "3,99 €",
+      "ku": true
+    },
     "slug": "der-schichtdienst-kompass"
   },
   {
@@ -971,6 +984,10 @@ window.BOOKS = [
       [
         "Erschienen",
         "30. November 2026"
+      ],
+      [
+        "ISBN",
+        "979-8147559093"
       ]
     ],
     "link": "https://www.amazon.de/dp/B0HTCTQ1KD",
@@ -985,7 +1002,7 @@ window.BOOKS = [
     "text": "Sparen sichtbar machen und dranbleiben: 63 Sparkarten, 24 ausmalbare Sparbilder und 20 abwechslungsreiche Sparchallenges für kleine und große Wünsche – für Erwachsene und Familien.",
     "img": "img/sparen-zum-ausmalen.jpg",
     "ordner": "sparen-zum-ausmalen",
-    "vorschau": 0,
+    "vorschau": 6,
     "fuer": "erwachsene",
     "facts": [
       [
@@ -1003,6 +1020,10 @@ window.BOOKS = [
       [
         "Erschienen",
         "6. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8149522323"
       ]
     ],
     "link": "https://www.amazon.de/dp/B0HV2Y2KJH",
@@ -1047,5 +1068,50 @@ window.BOOKS = [
     ],
     "link": "https://www.amazon.de/dp/B0HWMNP5MX",
     "slug": "mein-ernaehrungs-symptom-tagebuch-zum-ausfuellen"
+  },
+  {
+    "id": 26,
+    "cat": "Ratgeber",
+    "title": "Weniger gefallen, mehr du selbst",
+    "by": "Lena Lindner",
+    "meta": "Raus aus Overthinking und People Pleasing",
+    "text": "Wie du das Gedankenkarussell stoppst, ohne schlechtes Gewissen Nein sagst und bei dir ankommst – mit 22 kurzen Kapiteln, 25 Satz-Vorlagen, feinen Illustrationen und deinem 21-Tage-Weg aus der Harmoniefalle.",
+    "img": "img/weniger-gefallen.jpg",
+    "ordner": "weniger-gefallen",
+    "vorschau": 6,
+    "fuer": "erwachsene",
+    "facts": [
+      [
+        "Seiten",
+        "144"
+      ],
+      [
+        "Ausgabe",
+        "Taschenbuch"
+      ],
+      [
+        "Format",
+        "14,0 × 21,6 cm"
+      ],
+      [
+        "Für",
+        "Erwachsene"
+      ],
+      [
+        "Erschienen",
+        "20. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8154374306"
+      ]
+    ],
+    "link": "https://www.amazon.de/dp/B0HWZM3ND4",
+    "ebook": {
+      "url": "https://www.amazon.de/dp/B0HWZC4TSG",
+      "price": "4,99 €",
+      "ku": true
+    },
+    "slug": "weniger-gefallen-mehr-du-selbst"
   }
 ];
