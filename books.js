@@ -1113,5 +1113,50 @@ window.BOOKS = [
       "ku": true
     },
     "slug": "weniger-gefallen-mehr-du-selbst"
+  },
+  {
+    "id": 27,
+    "cat": "Ratgeber",
+    "title": "Schädlingsfrei ohne Gift",
+    "by": "Jan Hartmann",
+    "meta": "48-Stunden-Notfallplan & Raum-Protokolle",
+    "text": "Lebensmittelmotten, Kleidermotten, Papierfischchen und Vorratskäfer sicher erkennen, wirksam bekämpfen und dauerhaft fernhalten – mit Bestimmungsskizzen, 48-Stunden-Notfallplan und kostenlosen A4-Vorlagen.",
+    "img": "img/schaedlingsfrei-ohne-gift.jpg",
+    "ordner": "schaedlingsfrei",
+    "vorschau": 6,
+    "fuer": "erwachsene",
+    "facts": [
+      [
+        "Seiten",
+        "156"
+      ],
+      [
+        "Ausgabe",
+        "Taschenbuch"
+      ],
+      [
+        "Format",
+        "15,2 × 22,9 cm"
+      ],
+      [
+        "Für",
+        "Erwachsene"
+      ],
+      [
+        "Erschienen",
+        "21. Dezember 2026"
+      ],
+      [
+        "ISBN",
+        "979-8155384328"
+      ]
+    ],
+    "link": "https://www.amazon.de/dp/B0HX5ST3CV",
+    "ebook": {
+      "url": "https://www.amazon.de/dp/B0HX5VX11S",
+      "price": "5,99 €",
+      "ku": true
+    },
+    "slug": "schaedlingsfrei-ohne-gift"
   }
 ];
