@@ -16,6 +16,37 @@
     .replace(/"/g, '&quot;')
     .replace(/</g, '&lt;');
 
+  // Nur bekannte Quellen übernehmen. Keine Cookies oder Nutzerkennungen.
+  const kanal = (() => {
+    const q = new URLSearchParams(location.search);
+    const aliases = {ig:'instagram', instagram:'instagram', tt:'tiktok', tiktok:'tiktok',
+                     pin:'pinterest', pinterest:'pinterest', homepage:'homepage'};
+    const source = (q.get('utm_source') || q.get('quelle') || '').toLowerCase();
+    if (Object.prototype.hasOwnProperty.call(aliases, source)) return aliases[source];
+    let host = '';
+    try { host = new URL(document.referrer).hostname; } catch (_) {}
+    if (/(^|\.)instagram\.com$/.test(host) || /Instagram/i.test(navigator.userAgent)) return 'instagram';
+    if (/(^|\.)tiktok\.com$/.test(host) || /musical_ly|BytedanceWebview|TikTok|trill_/i.test(navigator.userAgent)) return 'tiktok';
+    if (/(^|\.)pinterest\.(de|com)$/.test(host) || host === 'pin.it') return 'pinterest';
+    return 'homepage';
+  })();
+
+  function kauflink(raw) {
+    const url = new URL(raw);
+    const id = url.pathname.match(/^\/dp\/([A-Z0-9]{10})\/?$/);
+    if (!id || !['amazon.de','www.amazon.de'].includes(url.hostname) || url.protocol !== 'https:') return '';
+    const tag = window.KANAL_TAGS?.[kanal]?.[id[1]];
+    if (kanal !== 'homepage' || tag) {
+      ['maas','ref_','tag'].forEach(k => url.searchParams.delete(k));
+      if (/^maas_adg_[a-zA-Z0-9_]+$/.test(tag || '')) {
+        url.searchParams.set('maas',tag);
+        url.searchParams.set('ref_','aa_maas');
+        url.searchParams.set('tag','maas');
+      }
+    }
+    return esc(url.href);
+  }
+
   // ---------- 1. NAV SCROLL + 6-SCENE LAZY CROSSFADE CINEMAGRAPH HERO ----------
   const nav = $('nav');
   const vidA = $('heroVidA');
@@ -293,10 +324,10 @@
       .join('');
 
     const btns = [];
-    if (b.link) btns.push(`<a class="btn-gold" href="${b.link}" target="_blank" rel="noopener">Taschenbuch bei Amazon →</a>`);
+    if (b.link) btns.push(`<a class="btn-gold" href="${kauflink(b.link)}" target="_blank" rel="noopener">Taschenbuch bei Amazon →</a>`);
     else btns.push(`<span class="btn-ghost" style="opacity:.75;cursor:default;">Bald erhältlich</span>`);
-    if (b.ebook) btns.push(`<a class="btn-ghost" href="${b.ebook.url}" target="_blank" rel="noopener">Kindle E-Book (${esc(b.ebook.price)}) →</a>`);
-    if (b.hardcover) btns.push(`<a class="btn-ghost" href="${b.hardcover.url}" target="_blank" rel="noopener">Hardcover →</a>`);
+    if (b.ebook) btns.push(`<a class="btn-ghost" href="${kauflink(b.ebook.url)}" target="_blank" rel="noopener">Kindle E-Book (${esc(b.ebook.price)}) →</a>`);
+    if (b.hardcover) btns.push(`<a class="btn-ghost" href="${kauflink(b.hardcover.url)}" target="_blank" rel="noopener">Hardcover →</a>`);
     $('mAction').innerHTML = `<div class="m-actions">${btns.join('')}</div>`;
 
     if (startSpread >= 0 && b.vorschau > 0) showSpread(startSpread);
@@ -405,6 +436,8 @@
     if (!a) return;
     const asin = (a.href.match(/\/dp\/([A-Z0-9]{10})/) || [])[1] || 'sonstiger-link';
     const title = ($('mTitle') && $('mTitle').textContent.trim()) || asin;
+    const tagged = new URL(a.href).searchParams.has('maas');
+    zaehle('kanalklick/' + kanal + '/' + asin + '/' + (tagged ? 'tag' : 'offen'), 'Amazon · ' + kanal + ' · ' + title);
     zaehle('amazon/' + asin, 'Amazon-Klick: ' + title);
   });
 })();
